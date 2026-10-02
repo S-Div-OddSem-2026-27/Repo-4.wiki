@@ -1,2 +1,1 @@
-![alt](url)
-<img width="1584" height="396" alt="White Abstract Gradient Simple Modern Business Profile LinkedIn Background Photo" src="https://github.com/user-attachments/assets/d41d09f2-79bb-45c5-92a7-abd7aae4e247" />
+<img width="1267" height="396" alt="White Abstract Gradient Simple Modern Business Profile LinkedIn Background Photo (1)" src="https://github.com/user-attachments/assets/90ac3d62-b22d-4f11-a18f-fece56d4d62f" />
