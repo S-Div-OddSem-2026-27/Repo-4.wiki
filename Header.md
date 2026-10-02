@@ -1,1 +1,0 @@
-<img width="1061" height="396" alt="White Abstract Gradient Simple Modern Business Profile LinkedIn Background Photo (2) (1)" src="https://github.com/user-attachments/assets/7dec866e-3db2-40ff-b553-27bfe37509b5" />
