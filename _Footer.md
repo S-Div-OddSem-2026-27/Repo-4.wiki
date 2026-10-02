@@ -1,1 +1,2 @@
-<img width="1061" height="396" alt="White Abstract Gradient Simple Modern Business Profile LinkedIn Background Photo (2) (1)" src="https://github.com/user-attachments/assets/d1a064ac-a581-4453-998d-3812ebe64ea3" />
+
+<img width="1280" height="640" alt="Team 4 - ‘S’ Division odd sem 2026-27" src="https://github.com/user-attachments/assets/b04cb426-a624-45bb-b294-9f383a9675e8" />
